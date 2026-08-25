@@ -1,0 +1,250 @@
+{
+  "product": "Memory Activity Prints — KDP Category Finder",
+  "note": "Amazon KDP Paperback categories for memory / brain-game / senior activity books. Researched via Publisher Rocket Category Search.",
+  "researched_date": "2026-08",
+  "total": 22,
+  "categories": [
+    {
+      "category": "Books > Parenting & Relationships > Aging Parents",
+      "display": "Parenting & Relationships > Aging Parents",
+      "sales_to_1": 34,
+      "sales_to_10": 12,
+      "publisher_pct": 0.56,
+      "has_data": true,
+      "cluster": "Caregiver & Aging",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Medical Books > Psychology > Neuropsychology",
+      "display": "Medical Books > Psychology > Neuropsychology",
+      "sales_to_1": 35,
+      "sales_to_10": 13,
+      "publisher_pct": 0.88,
+      "has_data": true,
+      "cluster": "Brain & Cognitive",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Medical Books > Psychology > Cognitive Neuroscience & Neuropsychology",
+      "display": "Medical Books > Psychology > Cognitive Neuroscience & Neuropsychology",
+      "sales_to_1": 43,
+      "sales_to_10": 9,
+      "publisher_pct": 0.82,
+      "has_data": true,
+      "cluster": "Brain & Cognitive",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Math Games",
+      "display": "Humor & Entertainment > Puzzles & Games > Math Games",
+      "sales_to_1": 68,
+      "sales_to_10": 10,
+      "publisher_pct": 0.18,
+      "has_data": true,
+      "cluster": "Puzzle & Word Games",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Health, Fitness & Dieting > Mental Health > Dementia",
+      "display": "Health, Fitness & Dieting > Mental Health > Dementia",
+      "sales_to_1": 70,
+      "sales_to_10": 26,
+      "publisher_pct": 0.66,
+      "has_data": true,
+      "cluster": "Memory Care & Clinical",
+      "clinical": true,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Teen & Young Adult > Hobbies & Games > Games & Activities > Puzzles",
+      "display": "Teen & Young Adult > Hobbies & Games > Games & Activities > Puzzles",
+      "sales_to_1": 70,
+      "sales_to_10": 9,
+      "publisher_pct": 0.05,
+      "has_data": true,
+      "cluster": "Puzzle & Word Games",
+      "clinical": false,
+      "audience_fit": "teen"
+    },
+    {
+      "category": "Books > Medical Books > Medicine > Internal Medicine > Neurology > Alzheimer's Disease",
+      "display": "Medical Books > Medicine > Internal Medicine > Neurology > Alzheimer's Disease",
+      "sales_to_1": 70,
+      "sales_to_10": 15,
+      "publisher_pct": 0.65,
+      "has_data": true,
+      "cluster": "Memory Care & Clinical",
+      "clinical": true,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Health, Fitness & Dieting > Psychology & Counseling > Neuropsychology",
+      "display": "Health, Fitness & Dieting > Psychology & Counseling > Neuropsychology",
+      "sales_to_1": 75,
+      "sales_to_10": 28,
+      "publisher_pct": 0.87,
+      "has_data": true,
+      "cluster": "Brain & Cognitive",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Health, Fitness & Dieting > Diseases & Physical Ailments > Alzheimer's Disease",
+      "display": "Health, Fitness & Dieting > Diseases & Physical Ailments > Alzheimer's Disease",
+      "sales_to_1": 75,
+      "sales_to_10": 15,
+      "publisher_pct": 0.65,
+      "has_data": true,
+      "cluster": "Memory Care & Clinical",
+      "clinical": true,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Quizzes",
+      "display": "Humor & Entertainment > Puzzles & Games > Quizzes",
+      "sales_to_1": 76,
+      "sales_to_10": 11,
+      "publisher_pct": 0.32,
+      "has_data": true,
+      "cluster": "Trivia & Quiz",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Children's Books > Activities, Crafts & Games > Activity Books > Mazes",
+      "display": "Children's Activities, Crafts & Games > Activity Books > Mazes",
+      "sales_to_1": 81,
+      "sales_to_10": 10,
+      "publisher_pct": 0.18,
+      "has_data": true,
+      "cluster": "Activity & Gift",
+      "clinical": false,
+      "audience_fit": "crossover"
+    },
+    {
+      "category": "Books > Self-Help > Memory Improvement",
+      "display": "Self-Help > Memory Improvement",
+      "sales_to_1": 92,
+      "sales_to_10": 15,
+      "publisher_pct": 0.45,
+      "has_data": true,
+      "cluster": "Memory & Recall",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Science & Math > Behavioral Sciences > Cognitive Psychology",
+      "display": "Science & Math > Behavioral Sciences > Cognitive Psychology",
+      "sales_to_1": 133,
+      "sales_to_10": 72,
+      "publisher_pct": 0.86,
+      "has_data": true,
+      "cluster": "Brain & Cognitive",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Trivia",
+      "display": "Humor & Entertainment > Puzzles & Games > Trivia",
+      "sales_to_1": 297,
+      "sales_to_10": 18,
+      "publisher_pct": 0.66,
+      "has_data": true,
+      "cluster": "Trivia & Quiz",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Puzzles",
+      "display": "Humor & Entertainment > Puzzles & Games > Puzzles",
+      "sales_to_1": 519,
+      "sales_to_10": 89,
+      "publisher_pct": 0.65,
+      "has_data": true,
+      "cluster": "Puzzle & Word Games",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Sudoku",
+      "display": "Humor & Entertainment > Puzzles & Games > Sudoku",
+      "sales_to_1": 519,
+      "sales_to_10": 64,
+      "publisher_pct": 0.58,
+      "has_data": true,
+      "cluster": "Puzzle & Word Games",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Children's Books > Activities, Crafts & Games > Games > Puzzles",
+      "display": "Children's Activities, Crafts & Games > Games > Puzzles",
+      "sales_to_1": 579,
+      "sales_to_10": 58,
+      "publisher_pct": 0.57,
+      "has_data": true,
+      "cluster": "Puzzle & Word Games",
+      "clinical": false,
+      "audience_fit": "child"
+    },
+    {
+      "category": "Books > Children's Books > Activities, Crafts & Games > Activity Books",
+      "display": "Children's Activities, Crafts & Games > Activity Books",
+      "sales_to_1": 579,
+      "sales_to_10": 266,
+      "publisher_pct": 0.5,
+      "has_data": true,
+      "cluster": "Activity & Gift",
+      "clinical": false,
+      "audience_fit": "crossover"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Humor > Self-Help & Psychology",
+      "display": "Humor & Entertainment > Humor > Self-Help & Psychology",
+      "sales_to_1": 1144,
+      "sales_to_10": 69,
+      "publisher_pct": 0.55,
+      "has_data": true,
+      "cluster": "Activity & Gift",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Logic & Brain Teasers",
+      "display": "Humor & Entertainment > Puzzles & Games > Logic & Brain Teasers",
+      "sales_to_1": 1575,
+      "sales_to_10": 54,
+      "publisher_pct": 0.57,
+      "has_data": true,
+      "cluster": "Brain & Cognitive",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Word Games",
+      "display": "Humor & Entertainment > Puzzles & Games > Word Games",
+      "sales_to_1": 1575,
+      "sales_to_10": 75,
+      "publisher_pct": 0.47,
+      "has_data": true,
+      "cluster": "Puzzle & Word Games",
+      "clinical": false,
+      "audience_fit": "adult"
+    },
+    {
+      "category": "Books > Humor & Entertainment > Puzzles & Games > Word Search",
+      "display": "Humor & Entertainment > Puzzles & Games > Word Search",
+      "sales_to_1": 1575,
+      "sales_to_10": 64,
+      "publisher_pct": 0.52,
+      "has_data": true,
+      "cluster": "Puzzle & Word Games",
+      "clinical": false,
+      "audience_fit": "adult"
+    }
+  ]
+}
