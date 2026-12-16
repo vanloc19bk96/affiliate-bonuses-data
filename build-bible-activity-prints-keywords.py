@@ -11,7 +11,8 @@ brands, other products and red-competition phrases ("Removed" sheet).
 This script is the second pass. KDP's keyword rules (kdp.amazon.com/help/topic/G201298500)
 say a keyword must truthfully describe the book and must not be a misspelling, so:
 
-  typo      dropped: the workbook's "Typo variant" rows (Amazon already corrects them)
+  typo         dropped: the workbook's "Typo variant" rows (Amazon already corrects them)
+  large print  dropped: Bible Activity Prints makes no large print books, so the claim would be false
 
 Every other row is kept, whatever its search volume, and tagged with what it claims about
 a book. launchpad.html only offers a keyword when every claim is true of the seller's book:
@@ -25,7 +26,6 @@ a book. launchpad.html only offers a keyword when every claim is true of the sel
                th:<season>   easter, christmas
                u:<use>       sundayschool, groups, family
   level      "easy" | "hard" | null (the book's level in Build a Book)
-  lp         true when the phrase says large print (the book must be large print)
   hide       backend only, never the title: the phrase may be someone's existing title, or its
              results are another product (curriculum workbooks)
   kind       what the phrase calls the book: activity, puzzle, wordsearch, crossword, trivia,
@@ -202,6 +202,10 @@ def build(xlsx):
             dropped['typo'] += 1
             examples.setdefault('typo', []).append(kw)
             continue
+        if re.search(r'large print', kw):
+            dropped['large print'] += 1
+            examples.setdefault('large print', []).append(kw)
+            continue
         if audience_raw not in AUDIENCE:
             problems.append(f'"{kw}": unknown audience {audience_raw!r}')
             continue
@@ -216,7 +220,6 @@ def build(xlsx):
             problems.append(f'"{kw}": unreadable searches {searches!r}')
             continue
         audience = AUDIENCE_OVERRIDE.get(kw, AUDIENCE[audience_raw])
-        lp = bool(re.search(r'large print', kw))
         k = {
             'keyword': kw,
             'group': GROUP_LABEL[category],
@@ -235,7 +238,6 @@ def build(xlsx):
             'ages': ages_of(kw, audience),
             'needs': needs_of(kw),
             'level': level_of(kw),
-            'lp': lp,
             'hide': 'existing book title' in note or 'curriculum' in note,
             'kind': kind_of(kw),
             'note': note,
@@ -291,7 +293,7 @@ def main():
         print(f'  {sum(k["group"] == g for k in kws):4d}  {g}')
     print('audience:', dict(Counter(k['audience'] for k in kws)))
     print('reader:', dict(Counter(k['reader'] for k in kws)), ' kind:', dict(Counter(k['kind'] for k in kws)))
-    print('with ages:', sum(k['ages'] is not None for k in kws), ' large print:', sum(k['lp'] for k in kws),
+    print('with ages:', sum(k['ages'] is not None for k in kws),
           ' level:', dict(Counter(k['level'] for k in kws if k['level'])), ' best picks:', sum(k['best'] for k in kws))
     if args.show == 'dropped':
         for reason, items in examples.items():
@@ -302,7 +304,7 @@ def main():
         for k in kws:
             print(f'{k["keyword"]:<38} {k["searches_label"]:>6} c{str(k["competition"]):>3} {k["audience"]:<9} '
                   f'{str(k["reader"] or "-"):<6} {str(k["ages"] or "-"):<8} {str(k["kind"] or "-"):<10} {k["needs"]}'
-                  f'{" LP" if k["lp"] else ""}{" HIDE" if k["hide"] else ""}{" L:" + k["level"] if k["level"] else ""}')
+                  f'{" HIDE" if k["hide"] else ""}{" L:" + k["level"] if k["level"] else ""}')
     for p in problems:
         print('PROBLEM:', p)
     if problems:
