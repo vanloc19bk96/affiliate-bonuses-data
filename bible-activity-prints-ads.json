@@ -1,0 +1,3537 @@
+{
+ "name": "Bible Activity Book: Amazon Ads Data",
+ "market": "Amazon.com",
+ "built": "2026-12-17",
+ "source": "Keywords: Publisher Rocket, Amazon.com, 16 Dec 2026 (Bible Activity Book - Clean Keywords.xlsx). Negatives: reviewed starter list (tools/negatives.csv), review before use. ASIN targets: tools/asin_targets.csv.",
+ "keywords": [
+  {
+   "id": 1,
+   "keyword": "biblical activity book",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 2616,
+   "competition": 50,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 2,
+   "keyword": "bible activity books",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 2062,
+   "competition": 61,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 3,
+   "keyword": "bible activity book",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 1836,
+   "competition": 67,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 4,
+   "keyword": "activity book bible",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 1640,
+   "competition": 59,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 5,
+   "keyword": "activity bible book",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 1527,
+   "competition": 62,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 6,
+   "keyword": "bible activities book",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 1409,
+   "competition": 51,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 7,
+   "keyword": "activity books bible",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 1380,
+   "competition": 57,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 8,
+   "keyword": "bible activity book bulk",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 1250,
+   "competition": 38,
+   "competitors": 10000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": "Bulk-buyer intent (churches, classes)"
+  },
+  {
+   "id": 9,
+   "keyword": "bible activities books",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 1167,
+   "competition": 52,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 10,
+   "keyword": "bible coloring and activity book",
+   "group": "Core: bible activity book",
+   "audience": "Any",
+   "searches": 634,
+   "competition": 49,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "Mentions coloring: use only if the book has coloring pages"
+  },
+  {
+   "id": 11,
+   "keyword": "bible verse activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 2841,
+   "competition": 47,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 12,
+   "keyword": "bible study activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 1252,
+   "competition": 49,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 13,
+   "keyword": "bible characters activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 1179,
+   "competition": 38,
+   "competitors": 40000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 14,
+   "keyword": "activity book of bible stories",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 896,
+   "competition": 27,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 15,
+   "keyword": "bible learning activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 687,
+   "competition": 42,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 16,
+   "keyword": "bible stories activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 659,
+   "competition": 38,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 17,
+   "keyword": "bible themed activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 629,
+   "competition": 29,
+   "competitors": 30000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 18,
+   "keyword": "bible story activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 608,
+   "competition": 29,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 19,
+   "keyword": "bible comic activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 402,
+   "competition": 31,
+   "competitors": 10000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 20,
+   "keyword": "bible theme activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": 337,
+   "competition": 23,
+   "competitors": 30000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 21,
+   "keyword": "bible knowledge activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 11,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 22,
+   "keyword": "bible overview activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 11,
+   "competitors": 3000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 23,
+   "keyword": "exploring the bible activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 25,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "May be an existing book title; check before using in visible text"
+  },
+  {
+   "id": 24,
+   "keyword": "family bible activity book",
+   "group": "Bible topic angle",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 25,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 25,
+   "keyword": "christian school activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 5831,
+   "competition": 64,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "May attract curriculum or homeschool workbook buyers"
+  },
+  {
+   "id": 26,
+   "keyword": "christian bible activity books",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 2591,
+   "competition": 59,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 27,
+   "keyword": "activity book for christians",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 2478,
+   "competition": 61,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 28,
+   "keyword": "activity book christian",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 2474,
+   "competition": 60,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 29,
+   "keyword": "activity book for christian",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 2298,
+   "competition": 56,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 30,
+   "keyword": "activity books christian",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 2099,
+   "competition": 65,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 31,
+   "keyword": "christian activity books",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 2043,
+   "competition": 64,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 32,
+   "keyword": "christian reading activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 1776,
+   "competition": 56,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 33,
+   "keyword": "christian bible activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 1752,
+   "competition": 57,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 34,
+   "keyword": "christian activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 1614,
+   "competition": 61,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 35,
+   "keyword": "christian activities book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 1260,
+   "competition": 38,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 36,
+   "keyword": "christian coloring activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 1072,
+   "competition": 61,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "Mentions coloring: use only if the book has coloring pages"
+  },
+  {
+   "id": 37,
+   "keyword": "chrisitan activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 1014,
+   "competition": 39,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": true,
+   "note": "Typo variant: backend only"
+  },
+  {
+   "id": 38,
+   "keyword": "christian story activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 951,
+   "competition": 39,
+   "competitors": 40000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 39,
+   "keyword": "christian activity book bulk",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 665,
+   "competition": 27,
+   "competitors": 3000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": "Bulk-buyer intent (churches, classes)"
+  },
+  {
+   "id": 40,
+   "keyword": "educational christian activity book",
+   "group": "Christian activity book",
+   "audience": "Any",
+   "searches": 435,
+   "competition": 64,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 41,
+   "keyword": "bible kid activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 5017,
+   "competition": 65,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 42,
+   "keyword": "bible activity book kids",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 3092,
+   "competition": 62,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 43,
+   "keyword": "bible activity book for kids",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 2862,
+   "competition": 63,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 44,
+   "keyword": "kids christian activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 2422,
+   "competition": 61,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 45,
+   "keyword": "kids bible activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 2063,
+   "competition": 65,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 46,
+   "keyword": "christian activity book kids",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1940,
+   "competition": 63,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 47,
+   "keyword": "christian kid activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1828,
+   "competition": 60,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 48,
+   "keyword": "bible kids activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1823,
+   "competition": 55,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 49,
+   "keyword": "christian kids activity books",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1799,
+   "competition": 58,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 50,
+   "keyword": "christian kids activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1753,
+   "competition": 62,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 51,
+   "keyword": "christian activity book girls",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1572,
+   "competition": 45,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 52,
+   "keyword": "bible activity book for boys",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1523,
+   "competition": 52,
+   "competitors": 40000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 53,
+   "keyword": "childrens bible activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1511,
+   "competition": 53,
+   "competitors": 70000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 54,
+   "keyword": "kids activity book bible",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1503,
+   "competition": 51,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 55,
+   "keyword": "child bible activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1473,
+   "competition": 57,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 56,
+   "keyword": "bible activity book for girls",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 1394,
+   "competition": 53,
+   "competitors": 40000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 57,
+   "keyword": "bible activity book toddler",
+   "group": "Kids activity book",
+   "audience": "Preschool / toddler",
+   "searches": 1375,
+   "competition": 55,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 58,
+   "keyword": "preschool bible activity book",
+   "group": "Kids activity book",
+   "audience": "Preschool / toddler",
+   "searches": 950,
+   "competition": 43,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 59,
+   "keyword": "christian activity book for kids",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 944,
+   "competition": 62,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 60,
+   "keyword": "bible activity book preschool",
+   "group": "Kids activity book",
+   "audience": "Preschool / toddler",
+   "searches": 884,
+   "competition": 43,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 61,
+   "keyword": "christian children activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 661,
+   "competition": 58,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 62,
+   "keyword": "christian childrens activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 651,
+   "competition": 63,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 63,
+   "keyword": "christian children activity books",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 647,
+   "competition": 59,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 64,
+   "keyword": "christian activity book toddler",
+   "group": "Kids activity book",
+   "audience": "Preschool / toddler",
+   "searches": 618,
+   "competition": 36,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 65,
+   "keyword": "bible activity book for kids 3-5",
+   "group": "Kids activity book",
+   "audience": "Preschool / toddler",
+   "searches": 600,
+   "competition": 53,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 66,
+   "keyword": "christian activity book for girls",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 539,
+   "competition": 48,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 67,
+   "keyword": "bible activity book for toddlers",
+   "group": "Kids activity book",
+   "audience": "Preschool / toddler",
+   "searches": 525,
+   "competition": 47,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 68,
+   "keyword": "childrens christian activity book",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 513,
+   "competition": 64,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 69,
+   "keyword": "christian childrens activity books",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 469,
+   "competition": 57,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 70,
+   "keyword": "christian activity book for boys",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 432,
+   "competition": 42,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 71,
+   "keyword": "teen christian activity book",
+   "group": "Kids activity book",
+   "audience": "Teens",
+   "searches": 357,
+   "competition": 14,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 72,
+   "keyword": "bible activity book age 10",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": 309,
+   "competition": 19,
+   "competitors": 40000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 73,
+   "keyword": "bible activity book for kids 8-12",
+   "group": "Kids activity book",
+   "audience": "Kids",
+   "searches": "<100",
+   "competition": 27,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 74,
+   "keyword": "christian teen activity book",
+   "group": "Kids activity book",
+   "audience": "Teens",
+   "searches": "<100",
+   "competition": 12,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 76,
+   "keyword": "bible study activity book adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 900,
+   "competition": 54,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 77,
+   "keyword": "bible activity book for elderly",
+   "group": "Adult activity book",
+   "audience": "Seniors",
+   "searches": 859,
+   "competition": 33,
+   "competitors": 4000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 78,
+   "keyword": "activity books for adults bible",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 664,
+   "competition": 39,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 79,
+   "keyword": "activity book for adults bible",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 637,
+   "competition": 28,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 80,
+   "keyword": "bible activity book men",
+   "group": "Adult activity book",
+   "audience": "Men",
+   "searches": 539,
+   "competition": 43,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 81,
+   "keyword": "christian activity book adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 529,
+   "competition": 16,
+   "competitors": 40000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 82,
+   "keyword": "christian activity book adult",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 520,
+   "competition": 22,
+   "competitors": 50000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 83,
+   "keyword": "adult bible activity book",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 417,
+   "competition": 19,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 84,
+   "keyword": "bible activity book for adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 394,
+   "competition": 22,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 85,
+   "keyword": "bible activity book adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 386,
+   "competition": 18,
+   "competitors": 50000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 86,
+   "keyword": "bible activity books adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 349,
+   "competition": 21,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 87,
+   "keyword": "adult bible study activity book",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 346,
+   "competition": 36,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 88,
+   "keyword": "bible adult activity book",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 334,
+   "competition": 19,
+   "competitors": 60000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 89,
+   "keyword": "bible fun activity book adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 324,
+   "competition": 16,
+   "competitors": 7000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 90,
+   "keyword": "adults bible activity book",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 323,
+   "competition": 26,
+   "competitors": 50000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 91,
+   "keyword": "christian adult activity book",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 321,
+   "competition": 18,
+   "competitors": 40000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 92,
+   "keyword": "bible activity book adult",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 320,
+   "competition": 25,
+   "competitors": 50000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 93,
+   "keyword": "bible activity book for adult",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 317,
+   "competition": 34,
+   "competitors": 50000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 94,
+   "keyword": "adult activity bible book",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 284,
+   "competition": 13,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 95,
+   "keyword": "bible activity book for women",
+   "group": "Adult activity book",
+   "audience": "Women",
+   "searches": 281,
+   "competition": 11,
+   "competitors": 40000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 96,
+   "keyword": "bible activity books for adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 256,
+   "competition": 18,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 97,
+   "keyword": "bible activity work book for adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 238,
+   "competition": 35,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 98,
+   "keyword": "bible activities book for adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": 200,
+   "competition": 28,
+   "competitors": 60000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 99,
+   "keyword": "bible fun activity book for adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": "<100",
+   "competition": 22,
+   "competitors": 8000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 100,
+   "keyword": "biblical activity book for adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": "<100",
+   "competition": 20,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 101,
+   "keyword": "christian activity book for adults",
+   "group": "Adult activity book",
+   "audience": "Adults",
+   "searches": "<100",
+   "competition": 29,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 102,
+   "keyword": "christian activity book for women",
+   "group": "Adult activity book",
+   "audience": "Women",
+   "searches": "<100",
+   "competition": 29,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 103,
+   "keyword": "bible based puzzle books",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 5448,
+   "competition": 63,
+   "competitors": 7000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 104,
+   "keyword": "bible puzzle book for women",
+   "group": "Puzzle book",
+   "audience": "Women",
+   "searches": 1609,
+   "competition": 51,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 105,
+   "keyword": "bible books puzzle",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 1568,
+   "competition": 52,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "May also match jigsaw puzzles"
+  },
+  {
+   "id": 106,
+   "keyword": "puzzle book with bible verses",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 1487,
+   "competition": 53,
+   "competitors": 6000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 108,
+   "keyword": "biblical puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 1045,
+   "competition": 39,
+   "competitors": 6000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 109,
+   "keyword": "puzzle book bible",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 1044,
+   "competition": 42,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 110,
+   "keyword": "biblical puzzle books",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 1038,
+   "competition": 46,
+   "competitors": 6000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 111,
+   "keyword": "bible puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 1010,
+   "competition": 54,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 112,
+   "keyword": "bible puzzle books",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 919,
+   "competition": 44,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 113,
+   "keyword": "scripture-based puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 854,
+   "competition": 19,
+   "competitors": 5000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 114,
+   "keyword": "christian themed puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 851,
+   "competition": 29,
+   "competitors": 9000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 115,
+   "keyword": "books of the bible puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 814,
+   "competition": 23,
+   "competitors": 50000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 116,
+   "keyword": "puzzle books bible",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 809,
+   "competition": 40,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 117,
+   "keyword": "bible puzzles books",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 772,
+   "competition": 36,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 118,
+   "keyword": "bible chapter puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 756,
+   "competition": 31,
+   "competitors": 2000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 119,
+   "keyword": "christian bible puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 726,
+   "competition": 45,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 120,
+   "keyword": "bible puzzle book for adults",
+   "group": "Puzzle book",
+   "audience": "Adults",
+   "searches": 722,
+   "competition": 37,
+   "competitors": 50000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 121,
+   "keyword": "bible puzzles book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 714,
+   "competition": 32,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 122,
+   "keyword": "bible study puzzle books",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 656,
+   "competition": 28,
+   "competitors": 10000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 123,
+   "keyword": "bible based puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 579,
+   "competition": 38,
+   "competitors": 7000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 124,
+   "keyword": "bible theme puzzle books",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 550,
+   "competition": 25,
+   "competitors": 7000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 125,
+   "keyword": "bible study puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 530,
+   "competition": 34,
+   "competitors": 10000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 126,
+   "keyword": "childrens bible puzzle books",
+   "group": "Puzzle book",
+   "audience": "Kids",
+   "searches": 437,
+   "competition": 27,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 127,
+   "keyword": "bible puzzle book for children",
+   "group": "Puzzle book",
+   "audience": "Kids",
+   "searches": 424,
+   "competition": 15,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 128,
+   "keyword": "childrens puzzle book bible",
+   "group": "Puzzle book",
+   "audience": "Kids",
+   "searches": 400,
+   "competition": 29,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 129,
+   "keyword": "bible puzzle book for kids",
+   "group": "Puzzle book",
+   "audience": "Kids",
+   "searches": 356,
+   "competition": 22,
+   "competitors": 10000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 130,
+   "keyword": "puzzle book with bible stories",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": 304,
+   "competition": 14,
+   "competitors": 9000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 131,
+   "keyword": "bible puzzle book kids",
+   "group": "Puzzle book",
+   "audience": "Kids",
+   "searches": 278,
+   "competition": 15,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 132,
+   "keyword": "bible story book with puzzles",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 8,
+   "competitors": 5000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 133,
+   "keyword": "bible themed puzzle book",
+   "group": "Puzzle book",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 26,
+   "competitors": 7000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 134,
+   "keyword": "bible word search for adults",
+   "group": "Word search",
+   "audience": "Adults",
+   "searches": 4239,
+   "competition": 69,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 136,
+   "keyword": "the bible word search",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 3721,
+   "competition": 50,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 137,
+   "keyword": "bible search words",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 3653,
+   "competition": 64,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "Word-order variant of bible word search"
+  },
+  {
+   "id": 138,
+   "keyword": "bible search word puzzle books",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 3563,
+   "competition": 64,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 139,
+   "keyword": "bible words search",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 3279,
+   "competition": 68,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "Word-order variant of bible word search"
+  },
+  {
+   "id": 140,
+   "keyword": "bible word search books",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 2923,
+   "competition": 64,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 142,
+   "keyword": "bible search word",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 2822,
+   "competition": 57,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "Word-order variant of bible word search"
+  },
+  {
+   "id": 143,
+   "keyword": "word bible search",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 2783,
+   "competition": 41,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "Word-order variant of bible word search"
+  },
+  {
+   "id": 145,
+   "keyword": "bible word search book",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 2651,
+   "competition": 62,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 148,
+   "keyword": "bible word searches",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 2308,
+   "competition": 61,
+   "competitors": 30000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 149,
+   "keyword": "bible word search adult",
+   "group": "Word search",
+   "audience": "Adults",
+   "searches": 1928,
+   "competition": 56,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 150,
+   "keyword": "word search for adults bible",
+   "group": "Word search",
+   "audience": "Adults",
+   "searches": 1784,
+   "competition": 59,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 151,
+   "keyword": "word search bible puzzle book",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 1694,
+   "competition": 57,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 152,
+   "keyword": "word search puzzles bible",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 1610,
+   "competition": 53,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 153,
+   "keyword": "word search on bible",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 976,
+   "competition": 24,
+   "competitors": 6000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 154,
+   "keyword": "bible word search books for adults",
+   "group": "Word search",
+   "audience": "Adults",
+   "searches": 941,
+   "competition": 64,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 155,
+   "keyword": "word search about the bible",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 929,
+   "competition": 41,
+   "competitors": 6000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 156,
+   "keyword": "word search about bible",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 795,
+   "competition": 40,
+   "competitors": 7000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 158,
+   "keyword": "bible word search for kids",
+   "group": "Word search",
+   "audience": "Kids",
+   "searches": 352,
+   "competition": 34,
+   "competitors": 8000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 159,
+   "keyword": "holy bible word search",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": 318,
+   "competition": 34,
+   "competitors": 4000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 160,
+   "keyword": "bible verse word search for adults",
+   "group": "Word search",
+   "audience": "Adults",
+   "searches": 253,
+   "competition": 37,
+   "competitors": 3000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 161,
+   "keyword": "bible name word search",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 6,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 162,
+   "keyword": "bible names word search",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 12,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 163,
+   "keyword": "bible verse word search puzzle book",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 28,
+   "competitors": 4000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 164,
+   "keyword": "bible word search and coloring",
+   "group": "Word search",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 1,
+   "competitors": 4000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": "Mentions coloring: use only if the book has coloring pages"
+  },
+  {
+   "id": 166,
+   "keyword": "bible crossword puzzles adults",
+   "group": "Crossword",
+   "audience": "Adults",
+   "searches": 1467,
+   "competition": 51,
+   "competitors": 5000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 167,
+   "keyword": "bible cross word puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 1447,
+   "competition": 55,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 168,
+   "keyword": "crossword puzzles biblical",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 1122,
+   "competition": 59,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 169,
+   "keyword": "biblical crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 1047,
+   "competition": 55,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 170,
+   "keyword": "bible study crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 984,
+   "competition": 51,
+   "competitors": 3000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 171,
+   "keyword": "crossword puzzles bible",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 839,
+   "competition": 45,
+   "competitors": 8000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 172,
+   "keyword": "bible crosswords puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 814,
+   "competition": 40,
+   "competitors": 8000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 173,
+   "keyword": "bible verses crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 689,
+   "competition": 40,
+   "competitors": 1000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 174,
+   "keyword": "crossword bible puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 663,
+   "competition": 28,
+   "competitors": 8000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 175,
+   "keyword": "bible based crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 631,
+   "competition": 31,
+   "competitors": 1000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 176,
+   "keyword": "bible crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 605,
+   "competition": 57,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 177,
+   "keyword": "bible crossword puzzle",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 592,
+   "competition": 66,
+   "competitors": 7000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 178,
+   "keyword": "bible cross word puzzle",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 567,
+   "competition": 25,
+   "competitors": 1000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 179,
+   "keyword": "bible verse crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 543,
+   "competition": 31,
+   "competitors": 1000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 180,
+   "keyword": "biblical crossword puzzels",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 524,
+   "competition": 27,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": true,
+   "note": "Typo variant: backend only"
+  },
+  {
+   "id": 181,
+   "keyword": "bible studies crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 499,
+   "competition": 25,
+   "competitors": 2000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 182,
+   "keyword": "bible crossword puzzles book",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 498,
+   "competition": 16,
+   "competitors": 8000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 183,
+   "keyword": "bible crossword puzzle book",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 475,
+   "competition": 37,
+   "competitors": 10000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 184,
+   "keyword": "bible themed crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 449,
+   "competition": 37,
+   "competitors": 1000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 185,
+   "keyword": "bible crossword puzzles for adults",
+   "group": "Crossword",
+   "audience": "Adults",
+   "searches": 223,
+   "competition": 45,
+   "competitors": 5000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 186,
+   "keyword": "biblical crossword puzzle books",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 223,
+   "competition": 17,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 187,
+   "keyword": "bible crossword puzzles easy",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 218,
+   "competition": 15,
+   "competitors": 3000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 189,
+   "keyword": "bible scripture crossword puzzles",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": 204,
+   "competition": 35,
+   "competitors": 5000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 190,
+   "keyword": "bible crossword puzzles for kids",
+   "group": "Crossword",
+   "audience": "Kids",
+   "searches": "<100",
+   "competition": 7,
+   "competitors": 3000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 191,
+   "keyword": "bible crossword puzzles hard",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 13,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 192,
+   "keyword": "bible crossword puzzles kids",
+   "group": "Crossword",
+   "audience": "Kids",
+   "searches": "<100",
+   "competition": 4,
+   "competitors": 7000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 193,
+   "keyword": "bible crossword puzzles with clues",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 1,
+   "competitors": 866,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 194,
+   "keyword": "crossword puzzle on bible",
+   "group": "Crossword",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 8,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 195,
+   "keyword": "family bible trivia book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 459,
+   "competition": 32,
+   "competitors": 2000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 196,
+   "keyword": "bible trivia book with answers",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 376,
+   "competition": 12,
+   "competitors": 2000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 197,
+   "keyword": "bible trivia question book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 325,
+   "competition": 23,
+   "competitors": 3000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 198,
+   "keyword": "bible trivia book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 312,
+   "competition": 18,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 199,
+   "keyword": "bible trivia crossword puzzles",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 287,
+   "competition": 23,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 200,
+   "keyword": "bible trivia books",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 280,
+   "competition": 9,
+   "competitors": 419,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 201,
+   "keyword": "bible trivia book for adults",
+   "group": "Trivia and quiz",
+   "audience": "Adults",
+   "searches": 267,
+   "competition": 18,
+   "competitors": 3000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 202,
+   "keyword": "biblical trivia books",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 252,
+   "competition": 9,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 203,
+   "keyword": "bible trivia activity book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 233,
+   "competition": 10,
+   "competitors": 4000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 204,
+   "keyword": "bible trivia quiz book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 214,
+   "competition": 11,
+   "competitors": 4000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 205,
+   "keyword": "trivia books of bible",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": 209,
+   "competition": 2,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 206,
+   "keyword": "bible facts and trivia book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 10,
+   "competitors": 4000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 207,
+   "keyword": "bible quiz book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 17,
+   "competitors": 6000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 208,
+   "keyword": "bible quiz book for adults",
+   "group": "Trivia and quiz",
+   "audience": "Adults",
+   "searches": "<100",
+   "competition": 9,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 209,
+   "keyword": "bible story trivia book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 2,
+   "competitors": 4000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 210,
+   "keyword": "bible trivia book for kids",
+   "group": "Trivia and quiz",
+   "audience": "Kids",
+   "searches": "<100",
+   "competition": 1,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 212,
+   "keyword": "bible trivia challenge book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 19,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 213,
+   "keyword": "bible trivia puzzle book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 11,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 214,
+   "keyword": "bible trivia question books",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 13,
+   "competitors": 2000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 215,
+   "keyword": "bible trivia test book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 1,
+   "competitors": 947,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 216,
+   "keyword": "biblical trivia book",
+   "group": "Trivia and quiz",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 5,
+   "competitors": 1000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 217,
+   "keyword": "sunday activity book for kids",
+   "group": "Sunday school",
+   "audience": "Kids",
+   "searches": 1816,
+   "competition": 60,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 218,
+   "keyword": "sunday school avtivity books",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 1587,
+   "competition": 56,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": true,
+   "note": "Typo variant: backend only"
+  },
+  {
+   "id": 219,
+   "keyword": "activities for sunday school",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 1477,
+   "competition": 52,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 220,
+   "keyword": "sunday school activity book",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 1434,
+   "competition": 52,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 221,
+   "keyword": "sunday school activity books",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 1265,
+   "competition": 45,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 222,
+   "keyword": "sunday school activty",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 819,
+   "competition": 24,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": true,
+   "note": "Typo variant: backend only"
+  },
+  {
+   "id": 223,
+   "keyword": "sunday school activity pages",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 800,
+   "competition": 31,
+   "competitors": 6000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 224,
+   "keyword": "activity books for sunday school",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 440,
+   "competition": 35,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 225,
+   "keyword": "sunday school activty book",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 406,
+   "competition": 14,
+   "competitors": 20000,
+   "rocket_pick": true,
+   "typo": true,
+   "note": "Typo variant: backend only"
+  },
+  {
+   "id": 226,
+   "keyword": "kids sunday school activity books",
+   "group": "Sunday school",
+   "audience": "Kids",
+   "searches": 346,
+   "competition": 53,
+   "competitors": 10000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 227,
+   "keyword": "sunday school activity booklets",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 321,
+   "competition": 33,
+   "competitors": 719,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 228,
+   "keyword": "activity book for sunday school",
+   "group": "Sunday school",
+   "audience": "Any",
+   "searches": 273,
+   "competition": 16,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 229,
+   "keyword": "christian easter activity book",
+   "group": "Seasonal (Easter, Christmas)",
+   "audience": "Any",
+   "searches": 630,
+   "competition": 18,
+   "competitors": 30000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 230,
+   "keyword": "easter activity book christian",
+   "group": "Seasonal (Easter, Christmas)",
+   "audience": "Any",
+   "searches": 481,
+   "competition": 13,
+   "competitors": 30000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 231,
+   "keyword": "easter bible activity book",
+   "group": "Seasonal (Easter, Christmas)",
+   "audience": "Any",
+   "searches": 392,
+   "competition": 21,
+   "competitors": 10000,
+   "rocket_pick": true,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 232,
+   "keyword": "bible word search christmas",
+   "group": "Seasonal (Easter, Christmas)",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 11,
+   "competitors": 4000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 233,
+   "keyword": "christian activity book christmas",
+   "group": "Seasonal (Easter, Christmas)",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 31,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 234,
+   "keyword": "christian holiday activity book",
+   "group": "Seasonal (Easter, Christmas)",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 12,
+   "competitors": 50000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  },
+  {
+   "id": 235,
+   "keyword": "christmas activity book christian",
+   "group": "Seasonal (Easter, Christmas)",
+   "audience": "Any",
+   "searches": "<100",
+   "competition": 12,
+   "competitors": 20000,
+   "rocket_pick": false,
+   "typo": false,
+   "note": ""
+  }
+ ],
+ "negatives": [
+  {
+   "term": "kjv",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Most shoppers searching a translation want that Bible, not an activity book. Remove this line if your puzzles use KJV verses and your title says so.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "niv",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want an NIV Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "esv",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want an ESV Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "nkjv",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want an NKJV Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "nlt",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want an NLT Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "csb",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want a CSB Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "nasb",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want an NASB Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "study bible",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want a study Bible (the full Bible with notes).",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "journaling bible",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want a journaling Bible with wide margins.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "devotional bible",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want a devotional Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "red letter",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "An edition feature of printed Bibles.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "thinline",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "An edition feature of printed Bibles.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "leather",
+   "match": "negativePhrase",
+   "group": "Bible translations and editions",
+   "reason": "Shoppers want a leather-bound Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "bible cover",
+   "match": "negativePhrase",
+   "group": "Bible accessories",
+   "reason": "Accessory, not a book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "bible case",
+   "match": "negativePhrase",
+   "group": "Bible accessories",
+   "reason": "Accessory, not a book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "bible tabs",
+   "match": "negativePhrase",
+   "group": "Bible accessories",
+   "reason": "Accessory, not a book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "bible bag",
+   "match": "negativePhrase",
+   "group": "Bible accessories",
+   "reason": "Accessory, not a book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "highlighter",
+   "match": "negativePhrase",
+   "group": "Bible accessories",
+   "reason": "Accessory, not a book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "highlighters",
+   "match": "negativePhrase",
+   "group": "Bible accessories",
+   "reason": "Accessory, not a book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "kindle",
+   "match": "negativePhrase",
+   "group": "Other formats",
+   "reason": "Shoppers want an ebook. Sponsored Products ads for your paperback do not serve them.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "ebook",
+   "match": "negativePhrase",
+   "group": "Other formats",
+   "reason": "Shoppers want an ebook.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "audiobook",
+   "match": "negativePhrase",
+   "group": "Other formats",
+   "reason": "Shoppers want audio.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "audible",
+   "match": "negativePhrase",
+   "group": "Other formats",
+   "reason": "Shoppers want audio.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "app",
+   "match": "negativePhrase",
+   "group": "Other formats",
+   "reason": "Shoppers want a phone app.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "dvd",
+   "match": "negativePhrase",
+   "group": "Other formats",
+   "reason": "Shoppers want a video.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "free",
+   "match": "negativePhrase",
+   "group": "Free and printable",
+   "reason": "Shoppers want something free.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "printable",
+   "match": "negativePhrase",
+   "group": "Free and printable",
+   "reason": "Shoppers want a file to print at home.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "printables",
+   "match": "negativePhrase",
+   "group": "Free and printable",
+   "reason": "Shoppers want a file to print at home.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "pdf",
+   "match": "negativePhrase",
+   "group": "Free and printable",
+   "reason": "Shoppers want a file to print at home.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "download",
+   "match": "negativePhrase",
+   "group": "Free and printable",
+   "reason": "Shoppers want a digital download.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "spanish",
+   "match": "negativePhrase",
+   "group": "Other languages",
+   "reason": "Shoppers want a book in Spanish.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "en espanol",
+   "match": "negativePhrase",
+   "group": "Other languages",
+   "reason": "Shoppers want a book in Spanish.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "espanol",
+   "match": "negativePhrase",
+   "group": "Other languages",
+   "reason": "Shoppers want a book in Spanish.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "biblia",
+   "match": "negativePhrase",
+   "group": "Other languages",
+   "reason": "Spanish word for Bible: shoppers want a Spanish book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "sticker",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Shoppers want stickers or a sticker book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "stickers",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Shoppers want stickers or a sticker book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "board book",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Board books are sturdy picture books for babies.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "flashcards",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Shoppers want a card set.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "flash cards",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Shoppers want a card set.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "cards",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Shoppers want a card game or card set.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "jigsaw",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Jigsaw shoppers want a boxed puzzle.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "1000 piece",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Jigsaw shoppers want a boxed puzzle.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "500 piece",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Jigsaw shoppers want a boxed puzzle.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "puzzle piece",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Jigsaw shoppers want a boxed puzzle.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "poster",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Wall decor.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "wall art",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Wall decor.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "shirt",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Clothing.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "bookmark",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Accessory, not a book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "crayons",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Art supplies.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "curriculum",
+   "match": "negativePhrase",
+   "group": "Products that are not activity books",
+   "reason": "Shoppers want a full homeschool or church curriculum.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "coloring book",
+   "match": "negativePhrase",
+   "group": "Coloring",
+   "reason": "The app skips this line when you tick Coloring pages in Step 1. Shoppers want a coloring book.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "coloring pages",
+   "match": "negativePhrase",
+   "group": "Coloring",
+   "reason": "The app skips this line when you tick Coloring pages in Step 1. Shoppers want coloring pages.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "storybook bible",
+   "match": "negativePhrase",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Shoppers want a children's Bible storybook.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "bible storybook",
+   "match": "negativePhrase",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Shoppers want a children's Bible storybook.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "story bible",
+   "match": "negativePhrase",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Shoppers want a children's story Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "picture bible",
+   "match": "negativePhrase",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Shoppers want a picture Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "childrens bible",
+   "match": "negativeExact",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Exact only: shoppers want a children's Bible. Phrase match would also block your own children's activity keywords.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "children's bible",
+   "match": "negativeExact",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Exact only: shoppers want a children's Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "kids bible",
+   "match": "negativeExact",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Exact only: shoppers want a kids Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "toddler bible",
+   "match": "negativeExact",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Exact only: shoppers want a toddler Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "baby bible",
+   "match": "negativeExact",
+   "group": "Children's Bibles and storybooks",
+   "reason": "Exact only: shoppers want a baby Bible.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "dementia",
+   "match": "negativePhrase",
+   "group": "Health topics",
+   "reason": "Avoids implying a health benefit and clicks from caregivers looking for therapy material.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "alzheimers",
+   "match": "negativePhrase",
+   "group": "Health topics",
+   "reason": "Avoids implying a health benefit and clicks from caregivers looking for therapy material.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "alzheimer",
+   "match": "negativePhrase",
+   "group": "Health topics",
+   "reason": "Avoids implying a health benefit and clicks from caregivers looking for therapy material.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "memory loss",
+   "match": "negativePhrase",
+   "group": "Health topics",
+   "reason": "Avoids implying a health benefit and clicks from caregivers looking for therapy material.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "large print",
+   "match": "negativePhrase",
+   "group": "Print size",
+   "reason": "Bible Activity Prints books are regular print, so large print shoppers will not find what they searched for.",
+   "applies_to": [
+    "Any"
+   ]
+  },
+  {
+   "term": "kids",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "A book for grown-ups does not serve shoppers looking for kids' books.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "kid",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "A book for grown-ups does not serve shoppers looking for kids' books.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "children",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "A book for grown-ups does not serve shoppers looking for children's books.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "childrens",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "A book for grown-ups does not serve shoppers looking for children's books.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "child",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "A book for grown-ups does not serve shoppers looking for children's books.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "toddler",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "A book for grown-ups does not serve shoppers looking for toddler books.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors",
+    "Kids",
+    "Teens"
+   ]
+  },
+  {
+   "term": "toddlers",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "A book for grown-ups does not serve shoppers looking for toddler books.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors",
+    "Kids",
+    "Teens"
+   ]
+  },
+  {
+   "term": "preschool",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "Preschool shoppers want a book for ages 3 to 5.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors",
+    "Kids",
+    "Teens"
+   ]
+  },
+  {
+   "term": "preschoolers",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "Preschool shoppers want a book for ages 3 to 5.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors",
+    "Kids",
+    "Teens"
+   ]
+  },
+  {
+   "term": "for boys",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "Shoppers want a book for boys.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "for girls",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "Shoppers want a book for girls.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "year old",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "Shoppers name a child's age, for example 7 year old.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors"
+   ]
+  },
+  {
+   "term": "teen",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "Shoppers want a book for teenagers.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors",
+    "Preschool / toddler"
+   ]
+  },
+  {
+   "term": "teens",
+   "match": "negativePhrase",
+   "group": "Children's audience",
+   "reason": "Shoppers want a book for teenagers.",
+   "applies_to": [
+    "Adults",
+    "Women",
+    "Men",
+    "Seniors",
+    "Preschool / toddler"
+   ]
+  },
+  {
+   "term": "adult",
+   "match": "negativePhrase",
+   "group": "Grown-up audience",
+   "reason": "A children's book does not serve shoppers looking for grown-up books.",
+   "applies_to": [
+    "Kids",
+    "Preschool / toddler",
+    "Teens"
+   ]
+  },
+  {
+   "term": "adults",
+   "match": "negativePhrase",
+   "group": "Grown-up audience",
+   "reason": "A children's book does not serve shoppers looking for grown-up books.",
+   "applies_to": [
+    "Kids",
+    "Preschool / toddler",
+    "Teens"
+   ]
+  },
+  {
+   "term": "seniors",
+   "match": "negativePhrase",
+   "group": "Grown-up audience",
+   "reason": "A children's book does not serve shoppers looking for books for seniors.",
+   "applies_to": [
+    "Kids",
+    "Preschool / toddler",
+    "Teens"
+   ]
+  },
+  {
+   "term": "elderly",
+   "match": "negativePhrase",
+   "group": "Grown-up audience",
+   "reason": "A children's book does not serve shoppers looking for books for older adults.",
+   "applies_to": [
+    "Kids",
+    "Preschool / toddler",
+    "Teens"
+   ]
+  },
+  {
+   "term": "for women",
+   "match": "negativePhrase",
+   "group": "Grown-up audience",
+   "reason": "A children's book does not serve shoppers looking for books for women.",
+   "applies_to": [
+    "Kids",
+    "Preschool / toddler",
+    "Teens"
+   ]
+  },
+  {
+   "term": "for men",
+   "match": "negativePhrase",
+   "group": "Grown-up audience",
+   "reason": "A children's book does not serve shoppers looking for books for men.",
+   "applies_to": [
+    "Kids",
+    "Preschool / toddler",
+    "Teens"
+   ]
+  }
+ ],
+ "asin_targets": []
+}
